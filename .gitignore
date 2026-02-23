@@ -1,0 +1,6 @@
+venv/
+__pychache__/
+.env
+*.pyc 
+node_modules/
+dist/
